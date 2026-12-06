@@ -1,0 +1,33 @@
+<!-- wp:template-part {"slug":"header"} /-->
+
+<!-- wp:group {"tagName":"main","className":"ct-main","layout":{"type":"constrained"}} -->
+<main class="wp-block-group ct-main"><!-- wp:html --><h1 style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap">All Recipes</h1><!-- /wp:html -->
+
+<!-- wp:group {"align":"full","className":"ct-arch-body","style":{"spacing":{"padding":{"top":"var:preset|spacing|30","bottom":"var:preset|spacing|60"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull ct-arch-body" style="padding-top:var(--wp--preset--spacing--30);padding-bottom:var(--wp--preset--spacing--60)"><!-- wp:query {"queryId":1,"query":{"perPage":100,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","inherit":true},"align":"wide","className":"ct-arch-query"} -->
+<div class="wp-block-query alignwide ct-arch-query"><!-- wp:post-template {"className":"ct-arch-grid","layout":{"type":"grid","columnCount":3}} -->
+<!-- wp:post-featured-image {"isLink":true,"sizeSlug":"medium_large","className":"ct-arch-card-img"} /-->
+
+<!-- wp:post-terms {"term":"category","className":"ct-card-loc"} /-->
+
+<!-- wp:post-title {"isLink":true,"level":3,"className":"ct-card-title"} /-->
+
+<!-- wp:post-excerpt {"className":"ct-arch-excerpt","excerptLength":18} /-->
+<!-- /wp:post-template -->
+
+<!-- wp:query-pagination {"className":"ct-pagination","layout":{"type":"flex","justifyContent":"center"}} -->
+<!-- wp:query-pagination-previous /-->
+<!-- wp:query-pagination-numbers /-->
+<!-- wp:query-pagination-next /-->
+<!-- /wp:query-pagination -->
+
+<!-- wp:query-no-results -->
+<!-- wp:paragraph {"align":"center"} -->
+<p class="has-text-align-center">No recipes here yet. Check back soon.</p>
+<!-- /wp:paragraph -->
+<!-- /wp:query-no-results --></div>
+<!-- /wp:query --></div>
+<!-- /wp:group --></main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer"} /-->

@@ -1,0 +1,205 @@
+{
+    "$schema": "https://schemas.wp.org/wp/6.7/theme.json",
+    "version": 3,
+    "settings": {
+        "appearanceTools": true,
+        "useRootPaddingAwareAlignments": true,
+        "layout": {
+            "contentSize": "720px",
+            "wideSize": "1240px"
+        },
+        "color": {
+            "palette": [
+                {
+                    "slug": "base",
+                    "name": "Base",
+                    "color": "#f3eee2"
+                },
+                {
+                    "slug": "surface",
+                    "name": "Surface",
+                    "color": "#fdfbf5"
+                },
+                {
+                    "slug": "contrast",
+                    "name": "Contrast",
+                    "color": "#1f1d18"
+                },
+                {
+                    "slug": "ink",
+                    "name": "Ink",
+                    "color": "#36322a"
+                },
+                {
+                    "slug": "muted",
+                    "name": "Muted",
+                    "color": "#857c69"
+                },
+                {
+                    "slug": "olive",
+                    "name": "Olive",
+                    "color": "#4e6742"
+                },
+                {
+                    "slug": "olive-deep",
+                    "name": "Olive Deep",
+                    "color": "#3c5133"
+                },
+                {
+                    "slug": "olive-soft",
+                    "name": "Olive Soft",
+                    "color": "#e3e7d6"
+                },
+                {
+                    "slug": "ember",
+                    "name": "Ember",
+                    "color": "#c0552c"
+                }
+            ],
+            "custom": false,
+            "defaultPalette": false,
+            "defaultGradients": false
+        },
+        "typography": {
+            "fluid": true,
+            "fontFamilies": [
+                {
+                    "name": "Fraunces",
+                    "slug": "display",
+                    "fontFamily": "\"Fraunces\", \"Playfair Display\", Georgia, serif",
+                    "fontFace": [
+                        {
+                            "fontFamily": "Fraunces",
+                            "fontWeight": "100 900",
+                            "fontStyle": "normal",
+                            "fontStretch": "normal",
+                            "src": [
+                                "file:./assets/fonts/fraunces.woff2"
+                            ],
+                            "fontDisplay": "swap"
+                        },
+                        {
+                            "fontFamily": "Fraunces",
+                            "fontWeight": "100 900",
+                            "fontStyle": "italic",
+                            "fontStretch": "normal",
+                            "src": [
+                                "file:./assets/fonts/fraunces-italic.woff2"
+                            ],
+                            "fontDisplay": "swap"
+                        }
+                    ]
+                },
+                {
+                    "name": "Inter",
+                    "slug": "body",
+                    "fontFamily": "Inter, system-ui, sans-serif",
+                    "fontFace": [
+                        {
+                            "fontFamily": "Inter",
+                            "fontWeight": "400 700",
+                            "fontStyle": "normal",
+                            "src": [
+                                "file:./assets/fonts/inter.woff2"
+                            ],
+                            "fontDisplay": "swap"
+                        }
+                    ]
+                }
+            ],
+            "fontSizes": [
+                {
+                    "slug": "small",
+                    "name": "Small",
+                    "size": "0.8rem"
+                },
+                {
+                    "slug": "medium",
+                    "name": "Medium",
+                    "size": "1.05rem"
+                },
+                {
+                    "slug": "large",
+                    "name": "Large",
+                    "size": "clamp(1.4rem, 1.1rem + 1.2vw, 1.9rem)"
+                },
+                {
+                    "slug": "x-large",
+                    "name": "X Large",
+                    "size": "clamp(2rem, 1.4rem + 2.6vw, 3.2rem)"
+                },
+                {
+                    "slug": "xx-large",
+                    "name": "XX Large",
+                    "size": "clamp(2.6rem, 1.6rem + 4vw, 4.4rem)"
+                }
+            ]
+        },
+        "spacing": {
+            "units": [
+                "px",
+                "rem",
+                "vw",
+                "%"
+            ],
+            "spacingSizes": [
+                {
+                    "slug": "30",
+                    "name": "S",
+                    "size": "1rem"
+                },
+                {
+                    "slug": "40",
+                    "name": "M",
+                    "size": "2rem"
+                },
+                {
+                    "slug": "50",
+                    "name": "L",
+                    "size": "3.5rem"
+                },
+                {
+                    "slug": "60",
+                    "name": "XL",
+                    "size": "5.5rem"
+                },
+                {
+                    "slug": "70",
+                    "name": "XXL",
+                    "size": "8rem"
+                }
+            ]
+        }
+    },
+    "styles": {
+        "color": {
+            "background": "var(--wp--preset--color--base)",
+            "text": "var(--wp--preset--color--contrast)"
+        },
+        "typography": {
+            "fontFamily": "var(--wp--preset--font-family--body)",
+            "fontSize": "var(--wp--preset--font-size--medium)",
+            "lineHeight": "1.7"
+        },
+        "elements": {
+            "heading": {
+                "typography": {
+                    "fontFamily": "var(--wp--preset--font-family--display)",
+                    "fontWeight": "600",
+                    "lineHeight": "1.08"
+                }
+            },
+            "link": {
+                "color": {
+                    "text": "var(--wp--preset--color--olive)"
+                },
+                "typography": {
+                    "textDecoration": "none"
+                }
+            }
+        },
+        "spacing": {
+            "blockGap": "1.5rem"
+        }
+    }
+}
